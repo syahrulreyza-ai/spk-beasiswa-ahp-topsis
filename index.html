@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sistem pendukung keputusan penerima beasiswa dengan metode AHP dan TOPSIS">
+    <title>SPK Beasiswa — AHP + TOPSIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#" data-page="dashboard" aria-label="SPK Beasiswa, ringkasan">
+            <span class="brand-mark">S</span>
+            <span>SPK <span class="brand-accent">BEASISWA</span></span>
+        </a>
+        <nav id="navigation" class="navigation" aria-label="Navigasi utama"></nav>
+        <div class="backup-actions">
+            <button class="button button-quiet button-small" type="button" data-action="export">Ekspor data</button>
+            <button class="button button-quiet button-small" type="button" data-action="choose-import">Impor data</button>
+            <input id="import-file" type="file" accept="application/json,.json" hidden>
+        </div>
+        <div id="session-area" class="session-area"></div>
+    </header>
+    <main id="app" class="container"></main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <footer class="footer">
+        <span>Sistem Pendukung Keputusan Beasiswa · AHP + TOPSIS</span>
+        <span>Rekomendasi sistem perlu diverifikasi panitia.</span>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
